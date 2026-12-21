@@ -1,0 +1,80 @@
+<img src="img/calculadora.png" width="72" alt="">
+
+# Calculadora Moderna
+
+Alternativa gratis a la Calculadora de Windows, para Windows 10 y 11 de 64 bits. En español y sin publicidad.
+
+**[Descargar la última versión](https://github.com/EsqueletonBX/Calculadora-Moderna/releases/latest/download/CalculadoraModerna-Instalador.exe)** | [Versiones anteriores](../../releases) | [Página](https://esqueletonbx.github.io/calculadora.html)
+
+![Calculadora Moderna en modo básico, con el historial a la derecha](img/calc1.webp)
+
+Quince secciones en una sola ventana: desde la cuenta rápida hasta gráficas, matrices y préstamos.
+
+## Qué hace
+
+- **Cuentas de todos los días.** Escribís la cuenta entera, con paréntesis y porcentajes, y queda en el historial.
+- **Dólar y monedas.** Oficial, blue, MEP, CCL, tarjeta y cripto, además de euro, real y otras. Las cotizaciones se traen de internet.
+- **Finanzas.** IVA, descuentos, préstamos, plazo fijo, contado o cuotas, inflación y aumentos.
+- **Para estudiar.** Científica, gráficas de hasta cuatro funciones, ecuaciones, matrices, estadística y geometría.
+- **Para programar.** Binario, octal, decimal y hexadecimal, con los bits a la vista.
+- **Conversor y fechas.** Unidades, días entre fechas, edad, números romanos y más.
+
+![Gráficas de tres funciones en la misma pantalla](img/calc3.webp)
+
+Hasta cuatro funciones a la vez. Acercás con la rueda y arrastrás para moverte.
+
+![Cálculo de IVA en la sección Finanzas](img/calc4.webp)
+
+Cada cálculo de Finanzas tiene su formulario: completás los datos y el resultado sale solo.
+
+## Cómo se instala
+
+1. Descargá `CalculadoraModerna-Instalador.exe`.
+2. Abrilo y tocá **Instalar**. No pide permisos de administrador.
+
+Está hecho en AutoHotkey 2.0.35 y compilado a .exe: no hace falta tener AutoHotkey.
+
+## Preguntas frecuentes
+
+**¿Reemplaza a la calculadora que trae Windows?**
+
+Se instala al lado. La de Windows sigue estando, y podés usar la que quieras o anclar la nueva a la barra de tareas.
+
+**¿Funciona sin internet?**
+
+Sí. Solo necesita conexión para traer las cotizaciones y buscar versiones nuevas.
+
+**¿Necesito instalar AutoHotkey?**
+
+No. Los programas están hechos con AutoHotkey 2.0.35 y compilados a .exe, así que funcionan solos.
+
+**El navegador o Windows me muestra una advertencia**
+
+Pasa con programas nuevos que no tienen una firma digital paga. En Edge, abrí los tres puntos de la descarga y elegí «Conservar». Si aparece «Windows protegió su PC», tocá «Más información» y «Ejecutar de todas formas». Hacelo solo si lo bajaste de esta página o de los repositorios de EsqueletonBX en GitHub.
+
+**¿Cómo se actualizan?**
+
+Buscan solos si hay una versión nueva y te avisan. La instalás cuando quieras, desde Ajustes, con un botón. Ahí también elegís cada cuánto se busca: cada vez que lo abrís, cada hora, una vez por día, una vez por semana o nunca. Si tenés una versión anterior a Calculadora 2.2.2, Bloc 1.4.2 o Grabadora 1.1.2 y dice que la descarga llegó incompleta, bajá el instalador de esta página y abrilo encima: se arregla solo esa vez.
+
+**¿Qué datos envían?**
+
+Ninguno tuyo. Solo se conectan para ver si hay una versión nueva y, en la calculadora, para traer las cotizaciones.
+
+**¿Qué necesito para usarlos?**
+
+Windows 10 u 11 de 64 bits. Se instalan solo para tu usuario y no piden permisos de administrador.
+
+**¿Combinan con rustyfiles?**
+
+Sí, tienen un estilo parecido y se elige en Ajustes, con los mismos nombres. Son proyectos distintos: rustyfiles lo hace otro autor.
+
+**¿Cómo los desinstalo?**
+
+Como cualquier otro: Configuración, Aplicaciones, Aplicaciones instaladas.
+
+## Los otros programas
+
+- [Bloc Moderno](https://github.com/EsqueletonBX/Bloc-Moderno): alternativa al Bloc de notas de Windows
+- [Grabadora Moderna](https://github.com/EsqueletonBX/Grabadora-Moderna): alternativa a la Grabadora de sonidos de Windows
+
+Hecho por EsqueletonBX.
