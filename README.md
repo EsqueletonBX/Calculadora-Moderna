@@ -32,7 +32,7 @@ Cada cálculo de Finanzas tiene su formulario: completás los datos y el resulta
 1. Descargá `CalculadoraModerna-Instalador.exe`.
 2. Abrilo y tocá **Instalar**. No pide permisos de administrador.
 
-Es liviano: abierto y sin usar, ocupa unos 8 MB de memoria.
+Es liviano: abierto y sin usar, ocupa unos 7 MB de memoria.
 
 Está hecho en AutoHotkey 2.0.35 y compilado a .exe: no hace falta tener AutoHotkey instalado.
 
@@ -64,7 +64,7 @@ Ninguno tuyo. Solo se conectan para ver si hay una versión nueva y, en la calcu
 
 **¿Consumen mucha memoria?**
 
-No. Abiertos y sin usar, la Calculadora Moderna y Ejecutar Moderno ocupan unos 8 MB de memoria cada uno, la Grabadora Moderna unos 15 MB y el Bloc Moderno unos 17 MB, con menos del 1 % del procesador. Medido en una PC con un Intel N95; con archivos grandes o grabando, usan algo más.
+No. Abiertos y sin usar, la Calculadora Moderna y la Grabadora Moderna ocupan unos 7 MB de memoria cada una, el Bloc Moderno unos 8 MB y Ejecutar Moderno unos 6 MB (2 MB mientras espera escondido a que aprietes Win+R), con menos del 1 % del procesador. Medido en una PC con un Intel N95. Si los dejás quietos un rato, bajan todavía más; con archivos grandes o grabando, usan algo más.
 
 **¿Qué necesito para usarlos?**
 
@@ -72,7 +72,7 @@ Windows 10 u 11 de 64 bits. Se instalan solo para tu usuario y no piden permisos
 
 **¿Combinan con rustyfiles?**
 
-Sí, tienen un estilo parecido y se elige en Ajustes, con los mismos nombres. Son proyectos distintos: rustyfiles lo hace otro autor.
+Sí, tienen un estilo parecido y se elige en Ajustes, con los mismos nombres: Mica, Mica Alt, Acrílico, Sólido y HyperGlass. El HyperGlass tiene los mismos ajustes que rustyfiles y puede usar el vidrio de Windows o uno propio que deja ver en vivo lo que hay detrás. Son proyectos distintos: rustyfiles lo hace otro autor.
 
 **¿Cómo los desinstalo?**
 
