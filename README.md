@@ -32,7 +32,7 @@ Cada cálculo de Finanzas tiene su formulario: completás los datos y el resulta
 1. Descargá `CalculadoraModerna-Instalador.exe`.
 2. Abrilo y tocá **Instalar**. No pide permisos de administrador.
 
-Es liviano: abierto y sin usar, ocupa unos 7 MB de memoria.
+Es liviano: usa de 7 a 16 MB de memoria, según lo que estés haciendo.
 
 Está hecho en AutoHotkey 2.0.35 y compilado a .exe: no hace falta tener AutoHotkey instalado.
 
@@ -62,9 +62,9 @@ Cada vez que los abrís se fijan si hay una versión nueva y te avisan. La insta
 
 Ninguno tuyo. Solo se conectan para ver si hay una versión nueva y, en la calculadora, para traer las cotizaciones.
 
-**¿Consumen mucha memoria?**
+**¿Cuánta memoria usan?**
 
-No. Abiertos y sin usar, la Calculadora Moderna y la Grabadora Moderna ocupan unos 7 MB de memoria cada una, el Bloc Moderno unos 8 MB y Ejecutar Moderno unos 6 MB (2 MB mientras espera escondido a que aprietes Win+R), con menos del 1 % del procesador. Medido en una PC con un Intel N95. Si los dejás quietos un rato, bajan todavía más; con archivos grandes o grabando, usan algo más.
+Depende de lo que estés haciendo. Medido en una PC con un Intel N95: la Calculadora Moderna usa de 7 a 16 MB, el Bloc Moderno de 3 a 18 MB, la Grabadora Moderna de 1 a 18 MB y Ejecutar Moderno de 2 a 15 MB. Los números más bajos son con el programa quieto o minimizado. Los más altos son mientras usás Ajustes, que bajan solos unos segundos después de salir de ahí. Con archivos grandes o grabando, pueden usar algo más. En la misma PC, los programas que vienen instalados en Windows usaban bastante más: la Calculadora unos 37 MB, el Bloc de notas unos 78 MB y la Grabadora de sonidos unos 53 MB.
 
 **¿Qué necesito para usarlos?**
 
@@ -84,4 +84,4 @@ Como cualquier otro: Configuración, Aplicaciones, Aplicaciones instaladas.
 - [Grabadora Moderna](https://github.com/EsqueletonBX/Grabadora-Moderna): alternativa a la Grabadora de sonidos de Windows
 - [Ejecutar Moderno](https://github.com/EsqueletonBX/Ejecutar-Moderno): alternativa al Ejecutar de Windows
 
-Hecho por mi (EsqueletonBX).
+Hecho por EsqueletonBX.
