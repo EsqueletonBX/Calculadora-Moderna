@@ -3447,9 +3447,18 @@ class App {
         return p[2] < 40 && !q ? 2 : 1
     }
     static MActivaNC(w, l, m, h) {                          ; el material no se apaga al perder el foco
-        if this.Mia(h)
-            return DllCall("DefWindowProcW", "ptr", h, "uint", 0x86, "ptr", 1, "ptr", -1, "ptr")
-    }                                                       ; el -1 evita que Windows dibuje su marco clásico (parpadeo blanco)
+        if !this.Mia(h)
+            return
+        ; Al recuperar el foco, Windows aprovecha este aviso para dibujar su barra de título
+        ; clásica encima. Se responde con la ventana "oculta" para él, así no dibuja nada.
+        e := DllCall("GetWindowLongPtrW", "ptr", h, "int", -16, "ptr")
+        if (e & 0x10000000)
+            DllCall("SetWindowLongPtrW", "ptr", h, "int", -16, "ptr", e & ~0x10000000)
+        r := DllCall("DefWindowProcW", "ptr", h, "uint", 0x86, "ptr", 1, "ptr", -1, "ptr")
+        if (e & 0x10000000)
+            DllCall("SetWindowLongPtrW", "ptr", h, "int", -16, "ptr", e)
+        return r
+    }
     static MSinMarco(w, l, m, h) {
         if this.Mia(h)
             return 0
